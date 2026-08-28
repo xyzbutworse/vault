@@ -1,0 +1,229 @@
+{
+  "generatedAt": "2026-08-28T15:04:53.382Z",
+  "generator": "scripts/proof/generate-proof.mjs",
+  "version": "1.0.0",
+  "commit": "local-workspace (no git history)",
+  "deployment": {
+    "status": "NOT AVAILABLE",
+    "detail": "Run locally: bash supabase/tests/run.sh + python3 -m http.server 4173"
+  },
+  "labels": {
+    "environment": "VERIFIED",
+    "signatures": "VERIFIED",
+    "nim": "SIMULATED",
+    "realNimiqPay": "NOT AVAILABLE",
+    "liveDeployment": "NOT AVAILABLE"
+  },
+  "environment": {
+    "database": "PostgreSQL 16 (local, disposable)",
+    "migrations": [
+      "0001_init",
+      "0002_breach_manifest",
+      "0003_blackbox",
+      "0004_nim_incentive"
+    ],
+    "supabaseDeployed": false,
+    "scheme": "sign(sha256(\"\\x16Nimiq Signed Message:\\n\" + len + message))"
+  },
+  "nim": {
+    "status": "SIMULATED",
+    "note": "On-chain verification logic proven against the live Nimiq RPC (rpc.nimiqwatch.com) and a mocked chain; no real NIM transaction was sent (no device/treasury configured).",
+    "transactionHash": null
+  },
+  "latestHeist": {
+    "heist": "BLACKBOX",
+    "heistId": "BLACKBOX",
+    "roomCode": "EE9PFD",
+    "crew": [
+      {
+        "alias": "Host",
+        "role": "CIPHER",
+        "wallet": "NQ25 P5RV RGYM 1M6B VQYS YLB9 98Q0 9G1B C1UB"
+      },
+      {
+        "alias": "Mid",
+        "role": "SWITCH",
+        "wallet": "NQ26 T2X8 7V5T 628A G2JE MADP FP1U YYEU V7J1"
+      },
+      {
+        "alias": "Ghost",
+        "role": "GHOST",
+        "wallet": "NQ66 YDRG DSFC B254 N85R 4881 SB10 0MCU TYCB"
+      }
+    ],
+    "puzzleCommitment": "13842e75966822db1755fc4d865014bd7a6a09574339502f15ce45ea76bc30df",
+    "authorizationCount": 3,
+    "requiredAuthorizations": 3,
+    "verifiedSignatures": true,
+    "signatures": [
+      {
+        "alias": "Host",
+        "publicKey": "8a369869510773fc443eb7a76df0ab1964d5971f6dab8c23dd4dd9b1cf484a83",
+        "signature": "6917625c01a58752386472820a0b2b54e2ecefdfb48c5fab3e474c76e0aa5ab844b1d72299f29d50066a6846e6d12dc75a75fef3b01bd2bde6f2a93ff94ef203"
+      },
+      {
+        "alias": "Mid",
+        "publicKey": "447283fe9dce371e717c7dbe3b069b080b057c92a4f311c6132fa25ab3f1f0a0",
+        "signature": "7471c1b74557a32cca6b1c1cb9ec6be4f08d983dcedc46c4fe1a6fa57b36d9fa961ef7684f0a62f3c9bed139c8efb1c56aae589e82b1922ad036e9392ff05c02"
+      },
+      {
+        "alias": "Ghost",
+        "publicKey": "4fccf868f9664b59f7288e18a3d9b1114ebdee6cef124e9afbe3a507b20ae931",
+        "signature": "dedc4f2688edfa993736ab2432e39ef6f5b02a5f39924d1e5f02e3a894f0ec9ed6331013e42c3344ef9da509962c0d02ea31ec5c52facc2cc2415f6375661807"
+      }
+    ],
+    "completionState": "opened",
+    "clearTimeMs": 80,
+    "strikes": 2,
+    "backend": "VERIFIED — local Postgres, real Ed25519 signatures over the server-generated canonical manifest"
+  },
+  "attacks": [
+    {
+      "case": "ROOM / fourth player",
+      "attempted": true,
+      "result": "REJECTED",
+      "code": "P0001",
+      "detail": "Crew is full."
+    },
+    {
+      "case": "ROOM / guessed token",
+      "attempted": true,
+      "result": "REJECTED",
+      "code": "P0001",
+      "detail": "Invalid crew token."
+    },
+    {
+      "case": "ROOM / impersonate role",
+      "attempted": "non-host tries to start",
+      "result": "REJECTED",
+      "code": "P0001",
+      "detail": "Only the host can start."
+    },
+    {
+      "case": "PUZZLES / skip stages",
+      "attempted": "press_grid before the code is solved",
+      "result": "REJECTED",
+      "code": "P0001",
+      "detail": "Security grid is not active."
+    },
+    {
+      "case": "PUZZLES / wrong code",
+      "attempted": "submit an incorrect 6-digit code",
+      "result": "STRIKE",
+      "detail": "strikes increased to 1; access layer stays locked"
+    },
+    {
+      "case": "PUZZLES / replay accepted code",
+      "attempted": "resubmit the accepted code",
+      "result": "REJECTED",
+      "code": "P0001",
+      "detail": "Code layer is not active."
+    },
+    {
+      "case": "PUZZLES / wrong-role press",
+      "attempted": "mid pressed at step 0 (expected CIPHER)",
+      "result": "STRIKE",
+      "detail": "strikes=2, grid not advanced"
+    },
+    {
+      "case": "PUZZLES / replay switch",
+      "attempted": "press a switch after the grid cleared",
+      "result": "REJECTED",
+      "code": "P0001",
+      "detail": "Security grid is not active."
+    },
+    {
+      "case": "BREACH / invalid signature",
+      "attempted": "sign a tampered canonical manifest",
+      "result": "REJECTED",
+      "detail": "Ed25519 verification over the stored manifest failed"
+    },
+    {
+      "case": "BREACH / fabricated or altered manifest",
+      "attempted": "record with a manifest id that is not the stored hash",
+      "result": "REJECTED",
+      "code": "V0003",
+      "detail": "Manifest mismatch."
+    },
+    {
+      "case": "BREACH / duplicate authorization",
+      "attempted": "the same crew member authorizes twice with the same signature",
+      "result": "REJECTED",
+      "code": "V0001",
+      "detail": "Already authorized."
+    },
+    {
+      "case": "BREACH / non-crew wallet",
+      "attempted": "a crew member signs with a key bound to a different wallet",
+      "result": "REJECTED",
+      "detail": "public key must derive to the recorded crew wallet (WRONG_SIGNER)"
+    },
+    {
+      "case": "BREACH / expired manifest",
+      "attempted": "authorize after the 30s breach window lapsed",
+      "result": "REJECTED",
+      "code": "V0002",
+      "detail": "Breach window expired."
+    },
+    {
+      "case": "BREACH / authorize early",
+      "attempted": "record an authorization before the heist reached breach",
+      "result": "REJECTED",
+      "code": "V0004",
+      "detail": "The breach has not started."
+    },
+    {
+      "case": "NIM / fake purchase",
+      "attempted": "create a RELAY room without a verified key",
+      "result": "REJECTED",
+      "code": "V0008",
+      "detail": "A verified RELAY Heist Key is required."
+    },
+    {
+      "case": "NIM / wrong amount",
+      "attempted": "pay below the key price",
+      "result": "REJECTED",
+      "detail": "recorded as UNDERPAYMENT; no entitlement"
+    },
+    {
+      "case": "NIM / wrong recipient or payload",
+      "attempted": "pay to a wrong recipient or with a wrong VAULT:KEY payload",
+      "result": "REJECTED",
+      "detail": "WRONG_RECIPIENT / WRONG_PAYLOAD checks reject before entitlement"
+    },
+    {
+      "case": "NIM / reused transaction",
+      "attempted": "submit the same transaction hash twice",
+      "result": "REJECTED",
+      "detail": "idempotent by hash; never double-issues an entitlement"
+    },
+    {
+      "case": "NIM / canceled transaction",
+      "attempted": "report a payment that never reached a block",
+      "result": "REJECTED",
+      "detail": "stays pending, never entitled; abandoned as NOT_FOUND after the validity window"
+    }
+  ],
+  "negativeProof": [
+    {
+      "case": "WRONG SWITCH",
+      "outcome": "STRIKE",
+      "detail": "a wrong-role security-grid press increments strikes and does not advance the grid"
+    },
+    {
+      "case": "INVALID SIGNATURE",
+      "outcome": "REJECTED",
+      "detail": "a signature over any text other than the stored canonical manifest fails verification"
+    },
+    {
+      "case": "REPLAY",
+      "outcome": "REJECTED",
+      "detail": "replaying an old/other signature or manifest fails verification or the manifest-id check"
+    },
+    {
+      "case": "EXPIRED MANIFEST",
+      "outcome": "REJECTED",
+      "detail": "authorization after the breach deadline is refused (BREACH_EXPIRED)"
+    }
+  ]
+}

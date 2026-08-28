@@ -1,0 +1,577 @@
+{
+  "generatedAt": "2026-08-28T15:04:42.634Z",
+  "appUrl": "https://vault-miniapp-tau.vercel.app",
+  "environmentsRun": [
+    "desktop chrome (real)",
+    "mobile chrome 375×667 (emulated)",
+    "mobile chrome 360×800 (emulated)"
+  ],
+  "notAvailable": [
+    "iOS Safari (no device)",
+    "Nimiq Pay Mini App WebView (no device)",
+    "real Android/iPhone"
+  ],
+  "note": "A successful browser simulation does not count as Nimiq Pay testing.",
+  "results": [
+    {
+      "env": "desktop chrome",
+      "step": "home renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "home (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "home (controls visible)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "home (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "health endpoint",
+      "ok": true,
+      "detail": "v1.0.0"
+    },
+    {
+      "env": "desktop chrome",
+      "step": "create screen renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "create (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "join screen renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "briefing (crew reveal)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "briefing (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "briefing (controls visible)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "stage1 (code solved)",
+      "ok": true,
+      "detail": "584629"
+    },
+    {
+      "env": "desktop chrome",
+      "step": "stage2 grid reached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "grid (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "VAULT OPEN sequence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "demo badge (no fake verified)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "open (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "open (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "open (controls visible)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "share action runs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "share (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "home after heist (no stale listeners)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "no stale timers resurrect game",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "MISSION FAILED sequence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "relay briefing renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "relay stage1 renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "relay (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "proof page + labels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "proof labels",
+      "ok": true,
+      "detail": "Environment VERIFIED | Signatures VERIFIED | NIM purchase SIMULATED | Real Nimiq Pay NOT AVAILABLE | Live deployment NOT AVAILABLE"
+    },
+    {
+      "env": "desktop chrome",
+      "step": "proof (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "desktop chrome",
+      "step": "proof (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "home renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "home (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "home (controls visible)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "home (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "health endpoint",
+      "ok": true,
+      "detail": "v1.0.0"
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "create screen renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "create (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "join screen renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "briefing (crew reveal)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "briefing (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "briefing (controls visible)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "stage1 (code solved)",
+      "ok": true,
+      "detail": "503252"
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "stage2 grid reached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "grid (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "VAULT OPEN sequence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "demo badge (no fake verified)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "open (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "open (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "open (controls visible)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "share action runs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "share (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "home after heist (no stale listeners)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "no stale timers resurrect game",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "MISSION FAILED sequence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "relay briefing renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "relay stage1 renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "relay (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "proof page + labels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "proof labels",
+      "ok": true,
+      "detail": "Environment VERIFIED | Signatures VERIFIED | NIM purchase SIMULATED | Real Nimiq Pay NOT AVAILABLE | Live deployment NOT AVAILABLE"
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "proof (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (iPhone-ish 375×667)",
+      "step": "proof (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "home renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "home (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "home (controls visible)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "home (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "health endpoint",
+      "ok": true,
+      "detail": "v1.0.0"
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "create screen renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "create (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "join screen renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "briefing (crew reveal)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "briefing (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "briefing (controls visible)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "stage1 (code solved)",
+      "ok": true,
+      "detail": "812664"
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "stage2 grid reached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "grid (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "VAULT OPEN sequence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "demo badge (no fake verified)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "open (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "open (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "open (controls visible)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "share action runs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "share (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "home after heist (no stale listeners)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "no stale timers resurrect game",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "MISSION FAILED sequence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "relay briefing renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "relay stage1 renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "relay (no console errors)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "proof page + labels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "proof labels",
+      "ok": true,
+      "detail": "Environment VERIFIED | Signatures VERIFIED | NIM purchase SIMULATED | Real Nimiq Pay NOT AVAILABLE | Live deployment NOT AVAILABLE"
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "proof (no horizontal overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "env": "mobile chrome (Android-ish 360×800)",
+      "step": "proof (no console errors)",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": 93,
+  "total": 93
+}

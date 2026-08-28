@@ -1,0 +1,14 @@
+{
+  "name": "VAULT",
+  "description": "A cooperative heist game inside Nimiq Pay. Three players, three pieces of the puzzle, one vault that opens only when the crew coordinates and authorizes the final breach together.",
+  "version": "1.0.0",
+  "icon": "/assets/brand/icon.svg",
+  "heists": ["BLACKBOX", "RELAY"],
+  "deepLinks": {
+    "customScheme": "nimiqpay://miniapp?url=<YOUR_DEPLOYED_DOMAIN>",
+    "https": "https://nimpay.app/miniapps/open/<YOUR_DEPLOYED_DOMAIN>"
+  },
+  "openPath": "/",
+  "requiredApis": ["listAccounts", "sign", "sendBasicTransactionWithData", "isConsensusEstablished"],
+  "notes": "Per the current Nimiq Developer Center, Mini Apps have no JSON manifest schema — the configuration is the deep-link formats above plus window.nimiqPay.language. This file is our own metadata manifest for the submission."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "vault-multiplayer-tests",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic 3-player integration test for the VAULT multiplayer backend (Postgres RPCs).",
+  "scripts": {
+    "test": "node multiplayer-flow.test.mjs"
+  },
+  "devDependencies": {
+    "pg": "^8.13.1",
+    "@nimiq/core": "^2.20.0"
+  }
+}

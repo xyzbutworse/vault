@@ -1,0 +1,18 @@
+# Supabase project configuration.
+# Reference: https://supabase.com/docs/reference/cli/config
+
+project_id = "vault"
+
+[functions.verify-breach]
+verify_jwt = false
+# Supabase injects SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY automatically.
+
+[functions.verify-key-purchase]
+verify_jwt = false
+# Set these in the dashboard / `supabase secrets set`:
+#   VAULT_TREASURY_ADDRESS   (required)
+#   VAULT_RELAY_KEY_NIM      (default 1)
+#   NIMIQ_RPC_URL            (default https://rpc.nimiqwatch.com)
+#   VAULT_MIN_CONFIRMATIONS  (default 1)
+#   VAULT_PENDING_TTL_MS     (default 2h)
+#   ALLOWED_ORIGIN           (default *)

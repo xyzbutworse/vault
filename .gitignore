@@ -1,0 +1,7 @@
+.DS_Store
+.env
+.env.*
+.supabase/
+supabase/tests/node_modules/
+.vercel
+.vercel/

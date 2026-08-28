@@ -1,0 +1,6 @@
+{
+  "name": "vault",
+  "version": "1.0.0",
+  "commit": "local-workspace",
+  "heists": ["BLACKBOX", "RELAY"]
+}

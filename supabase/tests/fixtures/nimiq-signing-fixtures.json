@@ -1,0 +1,29 @@
+{
+  "description": "Deterministic known-good Nimiq signing fixtures for VAULT breach authorization.",
+  "scheme": "sign(sha256(\"\\x16Nimiq Signed Message:\\n\" + message.length + message))",
+  "derivationPath": "m/1234567'/1234567'/1234567'/1234567'/1234567'/1234567'/1234567'",
+  "sampleMessage": "VAULT BREACH v1\nHeist: BLACKBOX\nRoom: ABCDEF\nRoomId: 550e8400-e29b-41d4-a716-446655440000\nCrew: NQ01 HOST HOST HOST HOST HOST HOST HOST HOST|NQ02 MIDD MIDD MIDD MIDD MIDD MIDD MIDD MIDD|NQ03 GHOS GHOS GHOS GHOS GHOS GHOS GHOS GHOS\nStage: 3\nPuzzle: 0f9e2ad51e2f7c6c3b8f0d4c8e0d1b2a3c4d5e6f708192a3b4c5d6e7f8091a2b\nStrikes: 0\nNonce: 00000000-0000-0000-0000-000000000000\nIssued: 1787900000000\nExpires: 1787900030000",
+  "players": [
+    {
+      "id": "cipher",
+      "mnemonic": "absurd avoid scissors anxiety gather lottery category door army half long cage bachelor another expect people blade school educate curtain scrub monitor lady beyond",
+      "publicKey": "8a369869510773fc443eb7a76df0ab1964d5971f6dab8c23dd4dd9b1cf484a83",
+      "address": "NQ25 P5RV RGYM 1M6B VQYS YLB9 98Q0 9G1B C1UB",
+      "signatureOfSample": "af745b1e9430ed237661f84f25b7bc291981fc7982594ec4b72d44b26f93004a12a6768527784b91c627554e950b894cf3921e88dbe95669d732a2d9761b570b"
+    },
+    {
+      "id": "switch",
+      "mnemonic": "cancel baby simple engage give neglect pigeon earth club harvest mesh gather basket book speak plug damp scrub excess island sense pair wonder average",
+      "publicKey": "447283fe9dce371e717c7dbe3b069b080b057c92a4f311c6132fa25ab3f1f0a0",
+      "address": "NQ26 T2X8 7V5T 628A G2JE MADP FP1U YYEU V7J1",
+      "signatureOfSample": "22122e627ed973c49a674a9317bf7c30749c4c71330de47dee3f42c011a687189d7899ede30266c8a14bf4205f386c22bd1fc4186d03140f1ed4933e9a48d204"
+    },
+    {
+      "id": "ghost",
+      "mnemonic": "donor bamboo speed melody good picnic cement enact era heavy need pass benefit claim eyebrow print firm security final repeat shift quality laugh border",
+      "publicKey": "4fccf868f9664b59f7288e18a3d9b1114ebdee6cef124e9afbe3a507b20ae931",
+      "address": "NQ66 YDRG DSFC B254 N85R 4881 SB10 0MCU TYCB",
+      "signatureOfSample": "72bc783ccb5fd4758a4bac8274b8372066e4b2cf1bd8439e01624ae2e9642657813fd4c2ed682e4bd76ec2101a64ee7df416156388c52c57344f65dc3076d903"
+    }
+  ]
+}

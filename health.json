@@ -1,0 +1,8 @@
+{
+  "status": "ok",
+  "service": "vault",
+  "version": "1.0.0",
+  "commit": "local-workspace",
+  "environment": "local-static",
+  "generatedAt": "2026-08-28T00:00:00.000Z"
+}
