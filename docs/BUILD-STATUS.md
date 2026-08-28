@@ -32,6 +32,14 @@ Server-authoritative multiplayer engine, verified with a **deterministic three-p
 - RLS/grants verified: anon/authenticated can execute only the client RPCs; `vault_record_breach` is service-role only; no direct table access for anon; base tables revoked.
 - Fixed a latent role-assignment bug: the `LIMIT 1` role pick depended on the planner's join order (Merge Anti-Join could hand GHOST to the second player on small tables). Now ordered canonically via `array_position` and atomic `INSERT…SELECT`.
 
+### Submission freeze (deployment + docs)
+**Frontend deployed live**: https://vault-miniapp-tau.vercel.app — public, Lighthouse accessibility **100/100**, best-practices **100/100**, CLS **0**, TBT **0ms**, security headers (HSTS, nosniff, referrer-policy, permissions-policy), reviewer replay **93/93** from a clean profile against the live URL.
+
+- **Mini App config**: `nimiq-miniapp.json` + the current official deep-link formats (`nimiqpay://miniapp?url=…` and `https://nimpay.app/miniapps/open/…`).
+- **Deployables prepared**: `supabase/config.toml`, `vercel.json`, `.env.example`, CORS configurable per Edge Function via `ALLOWED_ORIGIN` (default `*`).
+- **Repo sanitized + committed** (`cbe6d67`, 63 files): LICENSE (MIT), SECURITY.md, production README, `docs/ARCHITECTURE.md` (diagram), `docs/FORGE-FINAL.md` (rubric audit), `docs/DEMO-SCRIPT.md` (60s script), `docs/SUBMISSION.md` (pitches/rubric/launch). No secrets; the service-role key is never committed.
+- **Still blocked** (external): Supabase backend deployment (no project) and real Nimiq Pay device testing (no device). The deployed frontend therefore runs in demo/proof mode. Final decision in `docs/FORGE-FINAL.md` → **SHIP STATUS: BLOCKED** with exactly two remaining external blockers.
+
 ### Reviewer replay & resilience (judge environment)
 Clean replay from a fresh profile across **desktop Chrome (real)** and **mobile viewports 375×667 / 360×800 (emulated)** — full flow to VAULT OPEN, MISSION FAILED, RELAY, and /proof — with assertions at every step: **0 console exceptions, 0 horizontal overflow, 0 hidden/clipped controls** (93/93 checks green; `scripts/reviewer-replay.mjs` → `proof/reviewer-replay.json`).
 
